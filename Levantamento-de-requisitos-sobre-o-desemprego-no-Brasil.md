@@ -33,6 +33,9 @@ Notificações via e-mail e/ou app (se houver):
 Para candidatos: quando uma nova vaga que se encaixe no perfil é publicada.
 Para empresas: quando um candidato se aplica para uma vaga.
 
+1.6. Pesquisa Avançada
+Filtros de pesquisa para candidatos e empresas (localidade, salário, nível de experiência, tipo de vaga, etc.).
+
 
 
 
