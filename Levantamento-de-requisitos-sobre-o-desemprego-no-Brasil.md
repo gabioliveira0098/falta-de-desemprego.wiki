@@ -1,0 +1,1 @@
+O problema mencionado é sobre a falta de emprego no Brasil. Para solucionar essa problemática, é importante a criação de um site, no estilo "Maria Brasileira." Nesse site, 
