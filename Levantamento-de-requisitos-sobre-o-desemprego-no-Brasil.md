@@ -1,4 +1,4 @@
-O problema mencionado é sobre a falta de emprego no Brasil. Para solucionar essa problemática, é importante a criação de um site, no estilo "Maria Brasileira." Nesse site, possui oportunidades de contratar pessoas, uma faxineira para as casas, é só digitar o seu cep, e procurar uma faxineira perto de sua cidade. No projeto, será criado um site para diversas áreas, oferecendo serviços como: faxineira, babá, professor particular, entre outros. A pessoa poderá enviar um currículo para ser contratada.
+O problema mencionado é sobre a falta de emprego no Brasil. Para solucionar essa problemática, é importante a criação de um site, no estilo "Maria Brasileira." Nesse site, possui oportunidades de contratar pessoas, uma faxineira para as casas, é só digitar o seu cep, e procurar uma faxineira perto de sua cidade. No projeto, será criado um site para diversas áreas, oferecendo serviços como: faxineira, babá, professor(a) particular, entre outros. A pessoa poderá enviar um currículo para ser contratada.
 
 1.1. Como será o site
 
@@ -6,9 +6,9 @@ O problema mencionado é sobre a falta de emprego no Brasil. Para solucionar ess
 
 • O nome do site será Empregos Brasil, mande já seu currículo para ser contratado
 
-• Sua interface será lilás e branca, e estará escrito "vagas de emprego na sua cidade, você só encontra aqui."
+• Sua interface será lilás e branca, e estará escrito "Vagas de emprego na sua cidade, você só encontra aqui."
 
-• Terá mais de mil vagas para você usuário enviar seu currículo e ser contratado.
+• Terá muitas vagas para você usuário enviar seu currículo e ser contratado.
 
 • Acesse já empregosBrasil.com.br para contratar alguém ou ser contratado.
 
