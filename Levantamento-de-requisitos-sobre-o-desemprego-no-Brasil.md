@@ -4,7 +4,7 @@ O problema mencionado é sobre a falta de emprego no Brasil. Para solucionar ess
 
 • No site terá um local para colocar o seu cep, e assim, irá aparecer pessoas para contratar. Se a pessoa quiser ser contratada é só enviar seu currículo. Terá diversas vagas de emprego, é só enviar seu currículo se quiser ser contratado.
 
-• O nome do site será empregos Brasil, mande já seu currículo para ser contratado
+• O nome do site será Empregos Brasil, mande já seu currículo para ser contratado
 
 • Sua interface será lilás e branca, e estará escrito "vagas de emprego na sua cidade você só encontra aqui."
 
