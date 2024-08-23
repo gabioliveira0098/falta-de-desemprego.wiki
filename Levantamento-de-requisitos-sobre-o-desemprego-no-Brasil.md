@@ -6,7 +6,7 @@ O problema mencionado é sobre a falta de emprego no Brasil. Para solucionar ess
 
 • O nome do site será Empregos Brasil, mande já seu currículo para ser contratado
 
-• Sua interface será lilás e branca, e estará escrito "vagas de emprego na sua cidade você só encontra aqui."
+• Sua interface será lilás e branca, e estará escrito "vagas de emprego na sua cidade, você só encontra aqui."
 
 • Terá mais de mil vagas para você usuário enviar seu currículo e ser contratado.
 
