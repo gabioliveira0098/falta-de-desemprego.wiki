@@ -39,6 +39,12 @@ Para empresas: quando um candidato se aplica para uma vaga.
 Filtros de pesquisa para candidatos e empresas (localidade, salário, nível de experiência, tipo de vaga, etc.).
 
 
+|     ID        | Second Header | First Header  | Second Header |
+| ------------- | ------------- | ------------- | ------------- |
+|   | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+
 
 
 
