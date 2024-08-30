@@ -40,9 +40,10 @@ Filtros de pesquisa para candidatos e empresas (localidade, salário, nível de 
 
 ## Requisitos Funcionais
 
-|   Descrição       |   Entrada     |       Saída          |    Pré-Condições       |
-| -------------     | ------------- | -------------        | -------------          |
-|Site de contratação|     CEP       |    Empregos locais   |O CEP deve estar correto|
+|   Descrição       |   Entrada      |       Saída          |    Pré-Condições                       |
+| -------------     | -------------  | -------------        | -------------                          |
+|Site de contratação|     CEP        |  Contratações locais |O CEP deve estar correto                |
+|Enviar o currículo |Dados do usuário|  Envio do currículo  |Os dados do usuário devem estar corretos|
 
 ## Requisitos não funcionais
 
