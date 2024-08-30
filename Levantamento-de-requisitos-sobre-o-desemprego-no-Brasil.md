@@ -14,8 +14,6 @@
 
 • Acesse já empregosBrasil.com.br para contratar alguém ou ser contratado.
 
-## Requisitos não funcionais
-
 1.2. Cadastro de Usuários
 Usuário Candidato:
 Cadastro com e-mail, senha, nome completo, e número de telefone.
