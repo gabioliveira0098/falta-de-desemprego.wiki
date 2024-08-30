@@ -38,10 +38,11 @@ Para empresas: quando um candidato se aplica para uma vaga.
 1.6. Pesquisa Avançada
 Filtros de pesquisa para candidatos e empresas (localidade, salário, nível de experiência, tipo de vaga, etc.).
 
+## Requisitos Funcionais
 
-|   Descrição       |   Entrada     |    Saída      |  Pré-Condições|
-| -------------     | ------------- | ------------- | ------------- |
-|Site de contratação| Content Cell  | Content Cell  | Content Cell  |
+|   Descrição       |   Entrada     |       Saída          |    Pré-Condições       |
+| -------------     | ------------- | -------------        | -------------          |
+|Site de contratação|     CEP       |    Empregos locais   |O CEP deve estar correto|
 
 
 
