@@ -41,8 +41,8 @@ Filtros de pesquisa para candidatos e empresas (localidade, salário, nível de 
 
 |     ID        | Second Header | First Header  | Second Header |
 | ------------- | ------------- | ------------- | ------------- |
-|   | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|    FR-01      | Content Cell  | Content Cell  |
+|               | Content Cell  | Content Cell  | Content Cell  |
 
 
 
