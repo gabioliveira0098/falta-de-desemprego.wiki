@@ -44,6 +44,13 @@ Filtros de pesquisa para candidatos e empresas (localidade, salário, nível de 
 | -------------     | ------------- | -------------        | -------------          |
 |Site de contratação|     CEP       |    Empregos locais   |O CEP deve estar correto|
 
+## Requisitos não funcionais
+
+|   Tipo        |   Descrição              |
+| ------------- | -------------            |
+|  Segurança    |Autenticação e autorização| 
+
+
 
 
 
