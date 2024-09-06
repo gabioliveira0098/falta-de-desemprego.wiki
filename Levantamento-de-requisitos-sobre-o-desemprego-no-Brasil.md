@@ -50,7 +50,7 @@ Filtros de pesquisa para candidatos e empresas (localidade, salário, nível de 
 |   Tipo        |   Descrição              |
 | ------------- | -------------            |
 |  Segurança    |Autenticação| 
-| Usabilidade   | estratégias para tornar o seu website eficiente, mais intuitivo e fácil para o usuário interagir|
+| Usabilidade   |Estratégias para tornar o seu website eficiente, mais intuitivo e fácil para o usuário interagir|
 
 
 
