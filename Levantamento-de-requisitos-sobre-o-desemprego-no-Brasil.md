@@ -42,14 +42,14 @@ Filtros de pesquisa para candidatos e empresas (localidade, salário, nível de 
 
 |   Descrição       |   Entrada      |       Saída          |    Pré-Condições                       |
 | -------------     | -------------  | -------------        | -------------                          |
-|Site de contratação|     CEP        |  Contratações locais |O CEP deve estar correto                |
+|Busca por profissional|     CEP        |  Contratações locais |O CEP deve estar correto                |
 |Enviar o currículo |Dados do usuário|  Envio do currículo  |Os dados do usuário devem estar corretos|
 
 ## Requisitos não funcionais
 
 |   Tipo        |   Descrição              |
 | ------------- | -------------            |
-|  Segurança    |Autenticação e autorização| 
+|  Segurança    |Autenticação| 
 
 
 
