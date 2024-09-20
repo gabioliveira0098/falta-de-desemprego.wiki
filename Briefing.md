@@ -11,7 +11,7 @@ R=
 R=
 
 5- A empresa possui Marca ou Manual de Identidade Visual?
-R=
+R= Manual de Identidade Visual 
 
 6- Qual objetivo do projeto?
 R= O objetivo do briefing é definir os resultados esperados para um projeto, e guiar os responsáveis por ele para a montagem de um material adequado.
