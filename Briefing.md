@@ -2,8 +2,7 @@
 R= 
 
 2- Qual o segmento da empresa?
-R= O conteúdo pode ser segmentado por equipe, como planejamento, criação e mídia.
-
+R= 
 3- Qual o público alvo?
 R=
 
