@@ -2,7 +2,7 @@
 R= Empregos Brasil 
 
 2- Qual o segmento da empresa?
-R= 
+R= Serviços pessoais 
 
 3- Qual o público alvo?
 R= Para todos os públicos 
