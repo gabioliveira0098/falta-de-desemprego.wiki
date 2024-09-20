@@ -1,13 +1,13 @@
 1- Qual o nome da empresa?
-R= 
+R= Empregos Brasil 
 
 2- Qual o segmento da empresa?
 R= 
 3- Qual o público alvo?
-R=
+R= Para todos os públicos 
 
 4- O projeto se refere a (1) site, (2) sistema ou (3) aplicativo? Ou todos?
-R=
+R= Site
 
 5- A empresa possui Marca ou Manual de Identidade Visual?
 R= Manual de Identidade Visual 
