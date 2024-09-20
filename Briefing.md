@@ -2,7 +2,7 @@
 R= 
 
 2- Qual o segmento da empresa?
-R=
+R= O conteúdo pode ser segmentado por equipe, como planejamento, criação e mídia.
 
 3- Qual o público alvo?
 R=
@@ -14,7 +14,7 @@ R=
 R=
 
 6- Qual objetivo do projeto?
-R=
+R= O objetivo do briefing é definir os resultados esperados para um projeto, e guiar os responsáveis por ele para a montagem de um material adequado.
 
 7- Quais são os as 3 principais concorrentes da empresa?
 R=
