@@ -3,6 +3,7 @@ R= Empregos Brasil
 
 2- Qual o segmento da empresa?
 R= 
+
 3- Qual o público alvo?
 R= Para todos os públicos 
 
