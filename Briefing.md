@@ -16,10 +16,10 @@ R= Manual de Identidade Visual
 R= O objetivo do briefing é definir os resultados esperados para um projeto, e guiar os responsáveis por ele para a montagem de um material adequado.
 
 7- Quais são os as 3 principais concorrentes da empresa?
-R=
+R= Maria Brasileira, Empregos.com.br, Trabalha Brasil
 
 8- Quais são as 3 referências de sites modelo?
-R=
+R= 
 
 9- Qual o prazo de lançamento do produto?
 R=
