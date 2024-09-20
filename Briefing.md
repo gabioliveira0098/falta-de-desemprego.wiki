@@ -19,10 +19,10 @@ R= O objetivo do briefing é definir os resultados esperados para um projeto, e 
 R= Maria Brasileira, Empregos.com.br, Trabalha Brasil
 
 8- Quais são as 3 referências de sites modelo?
-R= 
+R= Maria Brasileira, LinkedIn, vagas.com
 
 9- Qual o prazo de lançamento do produto?
 R=
 
 10- Vamos fazer um contrato, ok?
-R=
+R= Ok
