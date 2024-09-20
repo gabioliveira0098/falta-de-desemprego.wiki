@@ -14,7 +14,7 @@ R= Site.
 R= Manual de Identidade Visual.
 
 6- Qual objetivo do projeto?
-R= Auxiliar pessoas que procuram emprego em sua cidade local, ajudá-las a encontrar um emprego, ou ajudar na contratação de pessoas para serviços.
+R= Auxiliar pessoas que procuram emprego em sua cidade local, ajudá-las a encontrar um emprego, ou ajudar quem procura contratar alguém para serviços.
 
 7- Quais são os as 3 principais concorrentes da empresa?
 R= Maria Brasileira, Empregos.com.br e Trabalha Brasil.
