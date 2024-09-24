@@ -23,7 +23,7 @@ R= Maria Brasileira, Empregos.com.br e Trabalha Brasil.
 R= Maria Brasileira, LinkedIn e vagas.com
 
 9- Qual o prazo de lançamento do produto?
-R=
+R= 5 meses
 
 10- Vamos fazer um contrato, ok?
 R= Ok
